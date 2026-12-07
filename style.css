@@ -68,6 +68,7 @@ a {
 .profile img {
   width: 160px;
   border-radius: 50%;   /* make the picture round */
+  border: 5px solid #5981ac
 }
 
 /* ---------- Tables (on the research page) ---------- */
