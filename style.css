@@ -122,6 +122,37 @@ footer {
   margin-bottom: 0;
 }
 
-.card img {
-  width: 50%
+.rvcards {
+  display: grid;                       /* arrange the children in a grid */
+  grid-template-rows: 1fr 1fr; 
+  gap: 16px;  
 }
+
+.rvcard {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  padding: 4px 16px;
+}
+
+.rvcard img {
+  width: auto
+}
+
+.rhcards {
+  display: grid;                       /* arrange the children in a grid */
+  grid-template-columns: 1fr 1fr; 
+  gap: 16px;  
+}
+
+.rhcard {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  padding: 4px 16px;
+}
+
+.rhcard img {
+  width: auto
+}
+
