@@ -43,9 +43,9 @@ nav a:hover {
 
 /* ---------- The main content ---------- */
 main {
-  max-width: 800px;    /* keep lines from getting too long */
+  max-width: 900px;    /* keep lines from getting too long */
   margin: 0 auto;      /* center the content */
-  padding: 30px 40px;
+  padding: 20px 40px;
 }
 
 h2 {
@@ -63,10 +63,12 @@ a {
   display: flex;        /* picture and text side by side */
   gap: 30px;
   align-items: center;
+  justify-content: center;
+  margin: auto
 }
 
 .profile img {
-  width: 160px;
+  width: 190px;
   border-radius: 50%;   /* make the picture round */
   border: 5px solid #5981ac
 }
@@ -118,12 +120,12 @@ footer {
 }
 
 .card h3 {
-  color: #0033a0;
+  color: #5981ac;
   margin-bottom: 0;
 }
 
-.rvcards {
-  display: grid;                       /* arrange the children in a grid */
+.rvcards {                /* cards arranged vertically on research page */
+  display: grid;                       
   grid-template-rows: 1fr 1fr; 
   gap: 16px;  
 }
@@ -136,10 +138,16 @@ footer {
 }
 
 .rvcard img {
-  width: auto
+  width: 100%;
+  border:1px solid #d9d2d2;
+  padding: 0px
 }
 
-.rhcards {
+figcaption {
+  font-size: 0.7em
+}
+
+.rhcards {            /* cards arranged horizontally on research page */
   display: grid;                       /* arrange the children in a grid */
   grid-template-columns: 1fr 1fr; 
   gap: 16px;  
@@ -147,12 +155,18 @@ footer {
 
 .rhcard {
   background-color: white;
-  border-radius: 12px;
+  border-radius: 6px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-  padding: 4px 16px;
+  align-items: center;
 }
 
 .rhcard img {
-  width: 100%
+  width: auto;
+  max-width: 100%;
+  border:1px solid #d9d2d2;
+  margin: auto;
 }
 
+figure img {
+  width: auto
+}
