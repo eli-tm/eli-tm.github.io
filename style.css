@@ -77,6 +77,18 @@ a:hover {
   border: 5px solid #5981ac
 }
 
+/* ---------- 2 bulleted lists size by side ----------*/
+
+.dblist {
+  display: flex;        /* picture and text side by side */
+  gap: 30px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
 /* ---------- Tables (on the research page) ---------- */
 div.tb {
   height: 200px;
