@@ -140,24 +140,24 @@ footer {
 
 .rvcards {                /* cards arranged vertically on research page */
   display: grid;                       
-  grid-template-rows: 1fr 1fr; 
-  gap: 5px;  
+  grid-template-rows: auto auto auto auto; 
+  gap: 10px;  
 }
 
 .rvcard {
   background-color: white;
   border-radius: 12px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-  padding: 4px 16px;
+  padding: 4px;
+  margin: 0px;
   align-items: center;
 }
 
 .rvcard img {
   width: 100%;
-  max-inline-size: 50%;
+  inline-size: 100%;
+  margin: auto;
   border:1px solid #8e887c;
-  margin: center;
-  align-items: center;
 }
 
 figcaption {
@@ -183,8 +183,4 @@ figcaption {
   max-width: 100%;
   border:1px solid #8e887c;
   margin: auto;
-}
-
-figure img {
-  width: auto
 }

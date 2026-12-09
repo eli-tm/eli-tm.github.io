@@ -49,8 +49,8 @@
               <th>thine</th>
             <th>theeself</th>
           </tr>
-          </thead>
-        <tbody>
+         </thead>
+         <tbody>
             <tr>
               <td>LASE40</td>
               <td>2</td>
@@ -194,29 +194,31 @@
           </tbody>
       </table>
     </div>
-  <div class="rhcards"> <!--Display 2 figs + captions horizontally-->
-    <div class="rhcard">
-      <figure>
-    <img src="figures/INF_counts.png" alt="INF counts bar graph">
-    <figcaption>Fig. 1 - INF counts based on 2PSG pronoun use represented in a bar
-      graph.</figcaption>
-    </figure>
-    </div>
-    <div class="rhcard"> <!--Fix class for aesthetics-->
-      <figure>
-    <img src="figures/PN_counts.png" alt="2PSG Pronoun counts bar graph">
-    <figcaption>Fig. 2 - Total counts of 2PSG pronouns used across 20 INFs represented
-        in a bar graph.
-      </figcaption>
-    </figure>
-    </div>
-  </div>
-  <h3>INF Demographics</h3>
-    <p>After making a list of the INFs who use 2PSG pronouns, I filtered through the LASE INF
-      information sheet using their ID numbers. The sheet included information such as age, sex, 
-      occupation, etc. From the data available, I determined that education level, occupation,
-      and county were the most insightful. The next two figures compare education level and
-      occupation across all INFs and the grouped INFs who use 2PSG pronouns. 
+    <div class="rhcards"> <!--Display 2 figs + captions horizontally-->
+      <div class="rhcard">
+        <figure>
+          <img src="figures/INF_counts.png" alt="INF counts bar graph">
+          <figcaption>Fig. 1 - INF counts based on 2PSG pronoun use represented in a bar 
+            graph.</figcaption>
+       </figure>
+      </div>
+      <div class="rhcard"> <!--Fix class for aesthetics-->
+        <figure>
+         <img src="figures/PN_counts.png" alt="2PSG Pronoun counts bar graph">
+          <figcaption>Fig. 2 - Total counts of 2PSG pronouns used across 20 INFs represented in 
+            a bar graph.</figcaption>
+       </figure>
+     </div>
+   </div>
+   <h3>INF Demographics</h3>
+   <p>After making a list of the INFs who use 2PSG pronouns, I filtered through the LASE INF
+    information sheet using their ID numbers. The sheet included information such as age, sex, 
+    occupation, etc. From the data available, I determined that education level, occupation,
+    and county were the most insightful. Figures 3 and 4 compare education level and
+    occupation across all INFs and the grouped INFs who use 2PSG pronouns. To best visualize 
+    the data on county distribution, I plotted the percentage of both INF groups per county 
+    on the same bar chart in figure 5. And finally, figure 6 visualizes the county distribution 
+    further via a color key on a map of present day England.
     </p>
     <div class="rvcards">   <!--Display 2 figs + captions vertically-->
       <div class="rvcard">
@@ -227,49 +229,43 @@
         </figure>
         </div>
       <div class="rvcard"> <!--Fix class for aesthetics-->
-      <figure>
-        <img src="figures/inf_occupation.png" alt="INF occupation pie charts">
-        <figcaption>Fig. 4 - Occupations of all INFs and group INFs represented 
+        <figure>
+         <img src="figures/inf_occupation.png" alt="INF occupation pie charts">
+         <figcaption>Fig. 4 - Occupations of all INFs and group INFs represented 
           in 2 pie charts. </figcaption>
-      </figure>
-        </div>
+       </figure>
       </div>
-      <p>To best visualize the data on county distribution, I plotted the percentage of both INF 
-        groups per county on the same bar chart below.
-      </p>
-      <figure>
-        <img src="figures/inf_counties.png" alt="INF county distribution grouped bar chart">
-        <figcaption>Fig 5. All INFs and grouped INFs (2PSG users) distribution by county in percentage 
-          represented in a group bar chart.
-        </figcaption>
-      </figure>
-      <p>And finally, figure 6 visualizes the county distribution further via a color key on a map 
-        of modern day England.
-      </p>
-      <figure>
-        <img src="figures/map_figure.jpg" alt="Map of Southern England colored by grouped INF county
-        percentage">
-        <figcaption>Fig 6. A map of modern day England counties shaded in representation of grouped INF
-          county distribution percentage.
-        </figcaption>
-      </figure>
-      <p class="note">The counties of Southern England have changed since the interviews took place 
-        in 1937, so the map was shaded in best to represent the data.
-      </p>
-      <h3>Methods</h3>
-      <ul>
-        <li>Data source: Field pages belonging to the <em>Linguistic Atlas of Southern England</em> 
-        as part of the <a href="https://www.linguisticatlasproject.org/"><em>Linguistic Atlas Project</em>
-        </a> (LAP) of the University of Kentucky</li>
-        <li>Tools: Python, pandasmonium, matplotlib</li>
-      </ul>
+      <div class="rvcard">
+        <figure>
+          <img src="figures/inf_counties.png" alt="INF county distribution grouped bar chart">
+          <figcaption>Fig 5. All INFs and grouped INFs (2PSG users) distribution by county in percentage 
+            represented in a group bar chart.</figcaption>
+        </figure>
+      </div>
+      <div class="rvcard">
+        <figure>
+         <img src="figures/map_figure.jpg" alt="Map of Southern England colored by grouped INF county 
+         percentage">
+         <figcaption>Fig 6. A map of modern day England counties shaded in representation of grouped INF 
+            county distribution percentage.</figcaption>
+        </figure>
+      </div>
+   </div>
+  <p class="note">The counties of Southern England have changed since the interviews took place 
+    in 1937, so the map was shaded in best to represent the data.</p>
+  <h3>Methods</h3>
+  <ul>
+    <li>Data source: Field pages belonging to the <em>Linguistic Atlas of Southern England</em> 
+      as part of the <a href="https://www.linguisticatlasproject.org/"><em>Linguistic Atlas Project</em>
+      </a> (LAP) of the University of Kentucky</li>
+    <li>Tools: Python, pandasmonium, matplotlib</li>
+  </ul>
 
-      <h3>Future Work</h3>
-      <p>I will continue to work with LAP to create a better visualization of my data using coordinates, 
-        which are not available at the time of writing this. I intend to plot the coordinates of each 
-        INF on a map and attempt to delineate an isogloss and a heatmap. I believe using coordinates will 
-        be the best way to represent the data.
-      </p>
+  <h3>Future Work</h3>
+  <p>I will continue to work with LAP to create a better visualization of my data using coordinates, 
+    which are not available at the time of writing this. I intend to plot the coordinates of each 
+    INF on a map and attempt to delineate an isogloss and a heatmap. I believe using coordinates will 
+    be the best way to represent the data.</p>
   </main>
 
   <footer>
