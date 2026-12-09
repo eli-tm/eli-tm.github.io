@@ -149,12 +149,15 @@ footer {
   border-radius: 12px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
   padding: 4px 16px;
+  align-items: center;
 }
 
 .rvcard img {
   width: 100%;
+  max-inline-size: 50%;
   border:1px solid #8e887c;
-  padding: 0px
+  margin: center;
+  align-items: center;
 }
 
 figcaption {
