@@ -152,7 +152,7 @@ footer {
 
 .rvcards {                /* cards arranged vertically on research page */
   display: grid;                       
-  grid-template-rows: auto auto auto auto; 
+  grid-template-rows: auto auto; 
   gap: 10px;  
 }
 
@@ -195,16 +195,4 @@ figcaption {
   max-width: 100%;
   border:1px solid #8e887c;
   margin: auto;
-}
-
-/*Embedding pdf */
-.pdf {
-  width: 100%;
-  aspect-ratio: 4/3;
-}
-
-.pdf, html, body {
-  height: 100%;
-  margin: 0;
-  padding: 0;
 }

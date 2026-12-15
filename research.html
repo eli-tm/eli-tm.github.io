@@ -27,19 +27,30 @@
     <h2>LAP Research: Second Person Singular Pronouns in the <em>Linguistic Atlas of
       Southern England</em>
     </h2>
-    <h3>Read the working draft:</h3>
-    <iframe class="pdf" src="LASE_Pronouns_Research_Draft1.pdf" width="100%" height="100%"></iframe>
-
+    <p>Read the summary <a href ="summary\LASE_Pronouns_Trainor_Eli_Paper.pdf" download>here</a>.</p>
     <p>The <em>Linguistic Atlas of Southern England</em> (LASE) is a sub-project of LAP and
       gathered linguistic data from informants (INFs) in 1937. While transcribing the collected
       data, I noticed frequent occurence of the second person singular (2PSG) pronouns "thee/thou/
       thine/theeself," and that fascinated me. I was under the impression that 2PSG pronouns stopped 
       being used before 1937 when the LASE interviews took place. Not all INFs used 2PSG pronouns, so 
       what set them apart from the rest? As part of my project for a computation for linguistics
-      course and to investigate my questions, I processed the data using Pandasmonium and plotted the 
-      data using Matplotlib for Python.
-      </p>
-    <h3>Pronoun Frequency</h3>
+      course and to investigate my questions, I processed the data using Pandas and plotted the 
+      data using Matplotlib for Python. The final figure used <a href="https://ultimaps.com/">Ultimaps</a>
+      to represent data over a map of Southern England.
+    </p>
+    <h3>Data and Methods</h3>
+    <p>
+      The original data for my project was taken from original field pages from the LASE database. The data 
+      was transcribed and collected as spreadsheets, filtered to just include the spreadsheets where 2PSG 
+      pronouns occured, downloaded and cleaned in Python, and analyzed using Pandas and Matplotlib. I used 
+      Pandas to create multiple dataframes, scan for INFs who used 2PSG pronouns (referred to as Group A), 
+      and save their INF ID numbers to a list for examination. From there, each Group A INF's use of 2PSG 
+      pronouns was counted and stored in a table (see below). That table was then broken down further and 
+      visualized with Matplotlib. Finally, Ultimaps was used to visualize the sociolinguistic data of the 
+      Group A INFs' counties.
+    </p>
+    <h3>Results</h3>
+    <h4>Pronoun Frequency</h4>
     <p>After inputting the code, I found 22 of the 75 INFs that used 2PSG pronouns. The table below
       represents each of the 22 INFs (Group A) and the counts of their 2PSG pronoun usage. Figure 1 below 
       represents the counts of INFs who used each 2PSG pronoun, and figure 2 represents the total counts 
@@ -230,31 +241,16 @@
        </figure>
      </div>
    </div>
-   <h3>INF Demographics</h3>
+   <h4>INF Counties</h4>
    <p>After making a list of the Group A INFs, I filtered through the LASE INF
     information sheet using their ID numbers. The sheet included information such as age, sex, 
-    occupation, etc. From the data available, I determined that education level, occupation,
-    and county were the most insightful. Figures 3 and 4 compare education level and
-    occupation across all INFs and Group A INFs. To best visualize 
-    the data on county distribution, I plotted the percentage of both INF groups per county 
-    on the same bar chart in figure 5. And finally, figure 6 visualizes the county distribution 
-    further via a color key on a map of present day England.
+    occupation, etc. From the data available, I determined that the information most insightful 
+    to visualize was the INFs' counties. To best visualize the data on county distribution, I 
+    plotted the percentage of both INF groups per county on the same bar chart in figure 5. 
+    And finally, figure 6 visualizes the county distribution further via a color key on a map 
+    of present day England created on Ultimaps.
     </p>
-    <div class="rvcards">   <!--Display 2 figs + captions vertically-->
-      <div class="rvcard">
-        <figure>
-          <img src="figures/inf_edu_level.png" alt="INF education level pie charts">
-          <figcaption>Fig. 3 - Education level of all INFs and Group A INFs represented in 2 
-            pie charts.</figcaption>
-        </figure>
-        </div>
-      <div class="rvcard"> <!--Fix class for aesthetics-->
-        <figure>
-         <img src="figures/inf_occupation.png" alt="INF occupation pie charts">
-         <figcaption>Fig. 4 - Occupations of all INFs and Group A INFs represented 
-          in 2 pie charts. </figcaption>
-       </figure>
-      </div>
+    <div class="rvcards">   
       <div class="rvcard">
         <figure>
           <img src="figures/inf_counties.png" alt="INF county distribution grouped bar chart">
@@ -273,19 +269,25 @@
    </div>
   <p class="note">The counties of Southern England have changed since the interviews took place 
     in 1937, so the map was shaded in best to represent the data.</p>
-  <h3>Methods</h3>
-  <ul>
-    <li>Data source: Field pages belonging to the <em>Linguistic Atlas of Southern England</em> 
-      as part of the <a href="https://www.linguisticatlasproject.org/"><em>Linguistic Atlas Project</em>
-      </a> (LAP) of the University of Kentucky</li>
-    <li>Tools: Python, pandasmonium, matplotlib</li>
-  </ul>
-
-  <h3>Future Work</h3>
-  <p>I will continue to work with LAP to create a better visualization of my data using coordinates, 
-    which are not available at the time of writing this. I intend to plot the coordinates of each 
-    INF on a map and attempt to delineate an isogloss and a heatmap. I believe using coordinates will 
-    be the best way to represent the data.</p>
+  <h3>What It Means</h3>
+  <p>
+    Group A is in the minority of the LASE INFs. The most commonly used 2PSG pronoun is <em>thee</em>, 
+    and INFs who use the lesser common <em>theeself</em> are more likely to use <em>thee</em> more than 
+    the other Group A INFs-- up to 10 times. This gives the impression that those who use the lesser 
+    common pronouns also tend to use 2PSG pronouns more in general. There is also a clear concentration 
+    of Group A INFs on the west side of Southern England. None of the Group A INFs were located on the 
+    east coast. The counties with the most Group A INFs were Hampshire, Devon, Somerset, and Gloustershire, 
+    each with 13.6% of the INFs. This insinuates that Group A INFs belonged to a community of speakers 
+    which only existed on the west side of Southern England. 
+  </p>
+  <p>
+    Going forward, I hope to collect the correct coordinates of the INFs and plot them on another map 
+    in order to create a heatmap of 2PSG use and hopefully an isogloss. 
+  </p>
+  <h3>Code</h3>
+  <p>
+    See a collection of the code I used with annotations in a Quarto file <a href="https://github.com/eli-tm/LIN301/blob/main/homework/project_files/comp5/final_code_files/project5_trainor_eli.qmd">here</a>.
+  </p>
   </main>
 
   <footer>
